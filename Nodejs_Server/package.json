@@ -1,0 +1,25 @@
+{
+  "name": "family-accounting-server",
+  "version": "1.0.0",
+  "description": "Backend server for family accounting application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "jest"
+  },
+  "keywords": [
+    "accounting",
+    "express",
+    "api"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "jest": "^30.3.0",
+    "supertest": "^6.3.3"
+  }
+}

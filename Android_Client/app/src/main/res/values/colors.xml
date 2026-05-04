@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material Design 3 Color System - Light Mode -->
+    
+    <!-- Primary Colors -->
+    <color name="primary">#1E88E5</color>
+    <color name="primary_container">#BBDEFB</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_primary_container">#0D47A1</color>
+    
+    <!-- Secondary Colors -->
+    <color name="secondary">#26C6DA</color>
+    <color name="secondary_container">#B2EBF2</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="on_secondary_container">#006064</color>
+    
+    <!-- Tertiary Colors -->
+    <color name="tertiary">#AB47BC</color>
+    <color name="tertiary_container">#E1BEE7</color>
+    <color name="on_tertiary">#FFFFFF</color>
+    <color name="on_tertiary_container">#4A148C</color>
+    
+    <!-- Surface Colors -->
+    <color name="surface">#FAFAFA</color>
+    <color name="surface_variant">#E0E0E0</color>
+    <color name="on_surface">#212121</color>
+    <color name="on_surface_variant">#757575</color>
+    
+    <!-- Background Colors -->
+    <color name="background">#FFFFFF</color>
+    <color name="on_background">#212121</color>
+    
+    <!-- Semantic Colors -->
+    <color name="income_green">#00C853</color>
+    <color name="income_light">#B9F6CA</color>
+    <color name="expense_red">#FF3D00</color>
+    <color name="expense_light">#FFCCBC</color>
+    
+    <!-- Overlay Colors (State Layers) -->
+    <color name="overlay_light">#14000000</color>
+    <color name="overlay_medium">#1F000000</color>
+    
+    <!-- Legacy Colors (for compatibility) -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray_light">#E0E0E0</color>
+    <color name="gray_text">#757575</color>
+</resources>

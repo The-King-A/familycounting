@@ -1,0 +1,56 @@
+{
+  "users": [
+    {
+      "id": "user_1777889752433",
+      "username": "aaaaaa",
+      "password": "12345678"
+    }
+  ],
+  "records": [
+    {
+      "id": "record_1777889781923",
+      "userId": "user_1777889752433",
+      "type": "expense",
+      "category": "餐饮",
+      "amount": 200,
+      "date": "2026-05-04",
+      "remark": ""
+    },
+    {
+      "id": "record_1777889828475",
+      "userId": "user_1777889752433",
+      "type": "expense",
+      "category": "餐饮",
+      "amount": 300,
+      "date": "2026-05-04",
+      "remark": "122"
+    },
+    {
+      "id": "record_1777889905154",
+      "userId": "user_1777889752433",
+      "type": "income",
+      "category": "工资",
+      "amount": 9200,
+      "date": "2026-05-04",
+      "remark": "salary"
+    },
+    {
+      "id": "record_1777899315803",
+      "userId": "user_1777889752433",
+      "type": "expense",
+      "category": "娱乐",
+      "amount": 600,
+      "date": "2026-05-04",
+      "remark": "666"
+    },
+    {
+      "id": "record_1777902105246",
+      "userId": "user_1777889752433",
+      "type": "income",
+      "category": "娱乐",
+      "amount": 2000,
+      "date": "2026-06-04",
+      "remark": "111"
+    }
+  ]
+}
